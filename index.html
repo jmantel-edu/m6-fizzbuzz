@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FizzBuzz</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <h1>FizzBuzz!</h1>
+    <h3>Enter a number to play the FizzBuzz game!</h3>
+    <div class="center">
+        <input placeholder="Number" id="number">
+        <button onclick="changeResult(fizzBuzz(document.getElementById('number').value))">Calculate!</button><br>
+    </div>
+    <p id="result" style="font-size: 50px; text-align: center;"></p>
+</body>
+</html>
